@@ -1,3 +1,4 @@
 requests==2.25.1
 urllib3==1.26.5
 jinja2==2.11.3
+jaraco.context>=6.1.0  # CVE-2026-23949: pin jaraco.context to >=6.1.0 (was 5.3.0)
