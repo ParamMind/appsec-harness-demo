@@ -1,3 +1,6 @@
 requests==2.25.1
 urllib3==1.26.5
 jinja2==2.11.3
+# CVE-2026-23949: jaraco.context <6.1.0 has a Zip Slip path traversal vulnerability.
+# Pin to fixed version 6.1.0+.
+jaraco.context==6.1.0
