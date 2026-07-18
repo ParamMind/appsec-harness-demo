@@ -1,3 +1,5 @@
 requests==2.25.1
 urllib3==1.26.5
 jinja2==2.11.3
+# Pin jaraco.context to a safe version (CVE-2026-23949: Zip Slip path traversal in 5.2.0-6.1.0)
+jaraco.context>=6.1.1
