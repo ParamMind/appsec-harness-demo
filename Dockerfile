@@ -1,7 +1,7 @@
 # Demo remediation target for the AppSec guardian harness.
 # The scan bot runs `trivy image python:3.9-slim`; the resolver opens PRs here
 # to remediate CVEs (base-image bump / package pins).
-FROM python:3.9-slim
+FROM python:3.13-slim
 
 WORKDIR /app
 COPY requirements.txt .
